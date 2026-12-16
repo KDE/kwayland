@@ -21,6 +21,7 @@ class Q_DECL_HIDDEN Touch::Private
 {
 public:
     Private(Touch *q);
+    ~Private();
     void setup(wl_touch *t);
     WaylandPointer<wl_touch, wl_touch_release> touch;
     bool active = false;
@@ -114,6 +115,11 @@ qint32 TouchPoint::id() const
 Touch::Private::Private(Touch *q)
     : q(q)
 {
+}
+
+Touch::Private::~Private()
+{
+    qDeleteAll(sequence);
 }
 
 void Touch::Private::setup(wl_touch *t)

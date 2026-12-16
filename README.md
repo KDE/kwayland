@@ -2,6 +2,10 @@
 
 KWayland is a Qt-style API to interact with the wayland-client API.
 
+## Deprecated
+
+This library is considered deprecated. Prefer generating code from protocol files using QtWaylandScanner.
+
 ## Introduction
 
 The API is Qt-styled removing the needs to interact with a for a Qt developer

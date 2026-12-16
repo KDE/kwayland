@@ -11,3 +11,4 @@ libraries:
     - cmake: "Plasma::KWaylandClient"
 cmakename: KWayland
 group: plasma
+deprecated: true
